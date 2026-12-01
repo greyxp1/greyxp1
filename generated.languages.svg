@@ -68,12 +68,12 @@ div.ellipsis {
 </style>
 <div xmlns="http://www.w3.org/1999/xhtml" class="ellipsis">
 <h2>Most Used Languages</h2>
-<div><span class="progress"><span style="background-color:#dea584;width:70.734%;margin-right:0.707%"></span><span style="background-color:#7e7eff;width:15.658%;margin-right:0.157%"></span><span style="background-color:#3572A5;width:4.999%;margin-right:0.050%"></span><span style="background-color:#3178c6;width:4.108%;margin-right:0.041%"></span><span style="background-color:#000080;width:3.013%;margin-right:0.030%"></span><span style="background-color:#89e051;width:0.940%;margin-right:0.009%"></span><span style="background-color:#8b8b8b;width:0.325%;margin-right:0.003%"></span><span style="background-color:#663399;width:0.224%;margin-right:0.002%"></span></span></div>
+<div><span class="progress"><span style="background-color:#dea584;width:70.736%;margin-right:0.707%"></span><span style="background-color:#7e7eff;width:15.657%;margin-right:0.157%"></span><span style="background-color:#3572A5;width:4.999%;margin-right:0.050%"></span><span style="background-color:#3178c6;width:4.107%;margin-right:0.041%"></span><span style="background-color:#000080;width:3.012%;margin-right:0.030%"></span><span style="background-color:#89e051;width:0.940%;margin-right:0.009%"></span><span style="background-color:#8b8b8b;width:0.325%;margin-right:0.003%"></span><span style="background-color:#663399;width:0.224%;margin-right:0.002%"></span></span></div>
 <ul>
 <li>
 <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#dea584" viewBox="0 0 16 16" width="16" height="16"><path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">Rust</span>
-<span class="percent">70.73%</span>
+<span class="percent">70.74%</span>
 </li>
 <li>
 <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#7e7eff" viewBox="0 0 16 16" width="16" height="16"><path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
