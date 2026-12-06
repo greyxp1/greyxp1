@@ -68,22 +68,22 @@ div.ellipsis {
 </style>
 <div xmlns="http://www.w3.org/1999/xhtml" class="ellipsis">
 <h2>Most Used Languages</h2>
-<div><span class="progress"><span style="background-color:#dea584;width:72.323%;margin-right:0.723%"></span><span style="background-color:#7e7eff;width:14.882%;margin-right:0.149%"></span><span style="background-color:#3572A5;width:4.930%;margin-right:0.049%"></span><span style="background-color:#3178c6;width:3.466%;margin-right:0.035%"></span><span style="background-color:#000080;width:2.974%;margin-right:0.030%"></span><span style="background-color:#89e051;width:0.893%;margin-right:0.009%"></span><span style="background-color:#8b8b8b;width:0.316%;margin-right:0.003%"></span><span style="background-color:#663399;width:0.217%;margin-right:0.002%"></span></span></div>
+<div><span class="progress"><span style="background-color:#dea584;width:72.465%;margin-right:0.725%"></span><span style="background-color:#7e7eff;width:14.715%;margin-right:0.147%"></span><span style="background-color:#3572A5;width:4.939%;margin-right:0.049%"></span><span style="background-color:#3178c6;width:3.473%;margin-right:0.035%"></span><span style="background-color:#000080;width:2.979%;margin-right:0.030%"></span><span style="background-color:#89e051;width:0.894%;margin-right:0.009%"></span><span style="background-color:#8b8b8b;width:0.317%;margin-right:0.003%"></span><span style="background-color:#663399;width:0.218%;margin-right:0.002%"></span></span></div>
 <ul>
 <li>
 <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#dea584" viewBox="0 0 16 16" width="16" height="16"><path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">Rust</span>
-<span class="percent">72.32%</span>
+<span class="percent">72.46%</span>
 </li>
 <li>
 <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#7e7eff" viewBox="0 0 16 16" width="16" height="16"><path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">Nix</span>
-<span class="percent">14.88%</span>
+<span class="percent">14.71%</span>
 </li>
 <li>
 <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#3572A5" viewBox="0 0 16 16" width="16" height="16"><path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">Python</span>
-<span class="percent">4.93%</span>
+<span class="percent">4.94%</span>
 </li>
 <li>
 <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#3178c6" viewBox="0 0 16 16" width="16" height="16"><path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
@@ -93,7 +93,7 @@ div.ellipsis {
 <li>
 <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#000080" viewBox="0 0 16 16" width="16" height="16"><path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">Lua</span>
-<span class="percent">2.97%</span>
+<span class="percent">2.98%</span>
 </li>
 <li>
 <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#89e051" viewBox="0 0 16 16" width="16" height="16"><path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
